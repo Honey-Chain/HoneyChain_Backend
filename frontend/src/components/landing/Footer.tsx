@@ -13,7 +13,7 @@ const columns = [
       { label: "Verify a jar", href: "/verify" },
       { label: "How it works", href: "/#how-it-works" },
       { label: "For beekeepers", href: "/register" },
-      { label: "Live traceability", href: "/traceability" },
+      { label: "Live traceability", href: "/traceability/HC-VERIFIED-2026" },
     ],
   },
   {
@@ -79,9 +79,9 @@ export default function Footer() {
 
             {columns.map((col) => (
               <div key={col.heading} className="col-span-1">
-                <h4 className="text-xs font-medium uppercase tracking-wide text-paper/40 mb-4">
+                <h2 className="text-xs font-medium uppercase tracking-wide text-paper/40 mb-4">
                   {col.heading}
-                </h4>
+                </h2>
                 <ul className="flex flex-col gap-2.5">
                   {col.links.map((link) => (
                     <li key={link.label}>

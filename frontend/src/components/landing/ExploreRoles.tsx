@@ -71,8 +71,9 @@ export default function ExploreRoles() {
               <div className="relative w-full aspect-4/3">
                 <Image
                   src={r.image}
-                  alt={r.title}
+                  alt={`${r.title} portal in HoneyChain`}
                   fill
+                  sizes="(min-width: 768px) 33vw, (min-width: 640px) 50vw, 100vw"
                   className="object-cover"
                 />
               </div>

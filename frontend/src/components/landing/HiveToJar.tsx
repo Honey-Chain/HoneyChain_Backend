@@ -65,7 +65,7 @@ export default function HiveToJar() {
                   src={step.image}
                   alt={step.title}
                   fill
-                  priority
+                  sizes="(min-width: 768px) 256px, 192px"
                   className="object-contain"
                 />
               </ScrollReveal>

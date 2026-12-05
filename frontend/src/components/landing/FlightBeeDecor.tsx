@@ -29,7 +29,7 @@ export default function FlightBeeDecor({
         [side]: "-2%",
       }}
     >
-      <Image src={src} alt="" fill className="object-contain" />
+      <Image src={src} alt="" fill sizes="128px" className="object-contain" />
     </motion.div>
   );
 }

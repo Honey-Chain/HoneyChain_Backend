@@ -49,7 +49,10 @@ export default function Header() {
         </span>
       </Link>
 
-      <nav className="hidden items-center gap-8 text-sm text-ink/70 dark:text-ink-dark/70 md:flex">
+      <nav
+        aria-label="Primary navigation"
+        className="hidden items-center gap-8 text-sm text-ink/70 dark:text-ink-dark/70 md:flex"
+      >
         {navLinks.map((link) => (
           <Link
             key={link.label}

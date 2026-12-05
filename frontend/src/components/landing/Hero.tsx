@@ -52,6 +52,7 @@ export default function Hero() {
       {/* Honeycomb background + hover glow — single shared geometry, so they always line up */}
       <svg
         ref={svgRef}
+        aria-hidden="true"
         onMouseMove={handleSvgMove}
         onMouseLeave={handleSvgLeave}
         viewBox={`0 0 ${BOX_SIZE} ${BOX_SIZE}`}
@@ -118,9 +119,10 @@ export default function Hero() {
 
           <Image
             src="/images/landing/hero-image.png"
-            alt="Honey Chain mascot bee"
+            alt="HoneyChain verified beekeeping mascot"
             fill
             priority
+            sizes="(min-width: 1024px) 320px, (min-width: 768px) 288px, 256px"
             className="relative object-contain drop-shadow-[0_25px_25px_rgba(74,46,18,0.18)] h-100 w-100 "
           />
         </motion.div>

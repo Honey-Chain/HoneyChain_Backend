@@ -1,7 +1,16 @@
+import type { Metadata } from "next";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/landing/Footer";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 import { IconTarget, IconBulb, IconUsers } from "@tabler/icons-react";
+import { createPageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = createPageMetadata({
+  title: "About",
+  description:
+    "Built for Smart India Hackathon 2026 under the Ministry of MSME and KVIC Honey Mission — combining IoT hive sensors, AI diagnostics, and Ethereum Sepolia provenance.",
+  path: "/about",
+});
 
 const pillars = [
   {
@@ -57,9 +66,9 @@ export default function AboutPage() {
               >
                 <p.icon size={20} stroke={1.75} className="text-comb" />
               </div>
-              <h3 className="font-semibold text-ink dark:text-ink-dark mb-2">
+              <h2 className="font-semibold text-ink dark:text-ink-dark mb-2">
                 {p.title}
-              </h3>
+              </h2>
               <p className="text-sm text-ink/60 dark:text-ink-dark/60 leading-relaxed">
                 {p.body}
               </p>
